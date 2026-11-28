@@ -1,0 +1,19 @@
+{
+  "key.categories.mobkeys": "Mob Spawn Tasten",
+  "key.mobkeys.menu": "Menü öffnen",
+  "key.mobkeys.slot.1": "Slot 1 spawnen",
+  "key.mobkeys.slot.2": "Slot 2 spawnen",
+  "key.mobkeys.slot.3": "Slot 3 spawnen",
+  "key.mobkeys.slot.4": "Slot 4 spawnen",
+  "key.mobkeys.slot.5": "Slot 5 spawnen",
+  "key.mobkeys.slot.6": "Slot 6 spawnen",
+  "mobkeys.screen.title": "Mob Spawn Tasten",
+  "mobkeys.screen.hint": "Mob-Name (z. B. creeper) und Anzahl pro Slot einstellen",
+  "mobkeys.screen.slot": "Slot %s",
+  "mobkeys.screen.test": "Test",
+  "mobkeys.screen.keys": "Tasten festlegen...",
+  "mobkeys.field.mob": "Mob",
+  "mobkeys.field.count": "Anzahl",
+  "mobkeys.msg.invalid_mob": "Unbekannter oder nicht spawnbarer Mob: %s",
+  "mobkeys.msg.no_server": "Spawnen geht nur in Einzelspieler- oder LAN-Welten"
+}

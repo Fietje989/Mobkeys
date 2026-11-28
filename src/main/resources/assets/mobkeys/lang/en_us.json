@@ -1,0 +1,19 @@
+{
+  "key.categories.mobkeys": "Mob Spawn Keys",
+  "key.mobkeys.menu": "Open menu",
+  "key.mobkeys.slot.1": "Spawn slot 1",
+  "key.mobkeys.slot.2": "Spawn slot 2",
+  "key.mobkeys.slot.3": "Spawn slot 3",
+  "key.mobkeys.slot.4": "Spawn slot 4",
+  "key.mobkeys.slot.5": "Spawn slot 5",
+  "key.mobkeys.slot.6": "Spawn slot 6",
+  "mobkeys.screen.title": "Mob Spawn Keys",
+  "mobkeys.screen.hint": "Set mob name (e.g. creeper) and amount per slot",
+  "mobkeys.screen.slot": "Slot %s",
+  "mobkeys.screen.test": "Test",
+  "mobkeys.screen.keys": "Set keys...",
+  "mobkeys.field.mob": "Mob",
+  "mobkeys.field.count": "Amount",
+  "mobkeys.msg.invalid_mob": "Unknown or non-spawnable mob: %s",
+  "mobkeys.msg.no_server": "Spawning only works in singleplayer or LAN worlds"
+}

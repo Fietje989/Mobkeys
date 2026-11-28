@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "mobkeys",
+	"version": "${version}",
+	"name": "Mob Spawn Keys",
+	"description": "Lege Tasten fest: Tastendruck spawnt einen Mob (oder mehrere) bei dir. Menue ueber die Taste G.",
+	"authors": ["Mob Spawn Keys"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["de.mobkeys.MobKeysClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
